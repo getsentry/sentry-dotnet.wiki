@@ -1,0 +1,1 @@
+The documentation is located at: https://getsentry.github.io/sentry-dotnet
